@@ -1,0 +1,13 @@
+# Welcome to the SAS_Spectroscopy wiki!
+
+See the README.md file for all copyright and trademark information.
+The Alpy(tm), LISA(tm), LHires III(tm) and Echelle(tm) are trademenrks of
+[Shelyak (French)](https://www.shelyak.com/)(tm) and [Shelyak (English)](https://www.shelyak.com/?lang=en). this page has no official affiliation with any entities.
+
+SAS is the [Society for Astronomical Sciences](https://SocAstroSci.org) where videos of the first online workshop sessions reside. Thanks to SAS for their support.
+
+
+This GitHub repository is to facilitate exploring amateur astronomical spectroscopy. The Observations directory has example files for the Shelyak Alpy, and Lisa spectrograph.
+
+The papers directroy  [SAS_Spectrography papers](https://github.com/dxwayne/SAS_Spectrography/papers) has notes, etc related to the first online workshop.
+
