@@ -1,4 +1,4 @@
-# Vidio Monitoring of Remote Equipment
+# Video Monitoring of Remote Equipment
 *    http://www.easyn.com/
 
 # Remote Observatory Case Studies
