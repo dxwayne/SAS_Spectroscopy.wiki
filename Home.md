@@ -11,3 +11,7 @@ This GitHub repository is to facilitate exploring amateur astronomical spectrosc
 
 The papers directroy  [SAS_Spectrography papers](https://github.com/dxwayne/SAS_Spectrography/papers) has notes, etc related to the first online workshop.
 
+# Unix and related astronomy data reduction
+
+[IRAF/PyRAF Anaconda Glue PostgreSQL page.](https://github.com/dxwayne/SAS_Spectroscopy/wiki/PyRAF-IRAF-Astropy-Glue-PostgreSQL)
+
