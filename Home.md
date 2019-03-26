@@ -10,8 +10,9 @@ SAS is the [Society for Astronomical Sciences](https://SocAstroSci.org) where vi
 This GitHub repository is to facilitate exploring amateur astronomical spectroscopy. The Observations directory has example files for the Shelyak Alpy, and Lisa spectrograph.
 
 The papers directory  [SAS_Spectrography papers](https://github.com/dxwayne/SAS_Spectrography/papers) has notes, etc related to the first online workshop.
-
-[Resources links to equipment, techniques, topics from chats](https://github.com/dxwayne/SAS_Spectroscopy/wiki/_new)
+(https://github.com/dxwayne/SAS_Spectroscopy/wiki/_new)
+[Resources links to equipment, techniques, topics from chats]
+(https://github.com/dxwayne/SAS_Spectroscopy/wiki/Reference-Material)
 
 # Unix and related astronomy data reduction
 
