@@ -1,7 +1,7 @@
 # Welcome to the SAS_Spectroscopy wiki!
 
 See the README.md file for all copyright and trademark information.
-The Alpy(tm), LISA(tm), LHires III(tm) and Echelle(tm) are trademenrks of
+The Alpy(tm), LISA(tm), LHires III(tm) and Echelle(tm) are trademarks of
 [Shelyak (French)](https://www.shelyak.com/)(tm) and [Shelyak (English)](https://www.shelyak.com/?lang=en). this page has no official affiliation with any entities.
 
 SAS is the [Society for Astronomical Sciences](https://SocAstroSci.org) where videos of the first online workshop sessions reside. Thanks to SAS for their support.
