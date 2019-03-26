@@ -1,6 +1,10 @@
 # Video Monitoring of Remote Equipment
 *    http://www.easyn.com/
 
+# Exxternal Links
+
+[Robin Leadbeater High Res. Spectroscopy.](http://www.threehillsobservatory.co.uk/astro/20151010g%20BAA%20VSS%20NLO%20-%20High%20resolution%20spectroscopy%20(Robin%20Leadbeater).pdf)
+
 # Remote Observatory Case Studies
 
 [Pirate](http://pirate.open.ac.uk/)
