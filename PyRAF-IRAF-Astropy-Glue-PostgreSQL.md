@@ -1,5 +1,11 @@
 # PyRAF/IRAF
 
+Windows(tm) 7/10 pro has a HyperV (hypervisor) that directly supports Unubtu 18.04 Linux.
+That environment needs to be made pretty large, and will support all the tools here.
+Anaconda 3.x, astropy glue and PostgreSQL are platform agnostic. IRAF requires the
+X11 windows system and is restricted to Unix. However, with the free HyperV support
+for Linux -- that platform and its tools are now open to all.
+
 This section is not intended to be a ground-up tutorial, just a link to some
 interesting links and tricks associated with IRAF. 
 
