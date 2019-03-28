@@ -1,7 +1,7 @@
 # Video Monitoring of Remote Equipment
 * [Remote Camera Monitor Company](http://www.easyn.com/)
-* [Tom Smith and Tom Krajci 2011 Remote Robotic Observatories Pt. 1.](https://youtu.be/Q4ottUUGUHM)
-* [Tom Smith and Tom Krajci 2011 Remote Robotic Observatories Pt. 2](https://youtu.be/8VVWM3SQYHM)
+* [Tom Smith and Tom Krajci SAS 2011 Remote Robotic Observatories Pt. 1.](https://youtu.be/Q4ottUUGUHM)
+* [Tom Smith and Tom Krajci SAS 2011 Remote Robotic Observatories Pt. 2](https://youtu.be/8VVWM3SQYHM)
 
 # Exxternal Links
 
