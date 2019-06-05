@@ -1,5 +1,7 @@
 # Videos
 
+[4 June Zoom Session](https://youtu.be/XOsPbTNBHn0) [Special session where David Boyd talks about using low resolution spectrographs to determine radial velocity of certain systems]
+
 [3 June Zoom Session](https://youtu.be/_m_J0wJOd7A)
 
 [20 May Zoom Session](https://youtu.be/DdpbcmlBFa8)
@@ -17,5 +19,4 @@
 [25 March Zoom Session](https://youtu.be/1at-Nn8Wb4I)
 
 [18 March Zoom Session](https://youtu.be/-SZD-F8Mhq0)
-
 
