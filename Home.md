@@ -15,9 +15,9 @@ The papers directory [SAS_Spectrography papers](https://github.com/dxwayne/SAS_S
 # Zoom Videos
 [Meeting Videos](https://github.com/dxwayne/SAS_Spectroscopy/wiki/SAS-Workshop-Videos)
 
-SAS Symposium Workshop. Dr. David Boyd.
+SAS Symposium Workshop. David Boyd.
 
-[Dr. David Boyd SAS Workshop Resource Links](https://github.com/dxwayne/SAS_Spectroscopy/blob/master/papers/Scientific%20Analysis%20of%20Amateur%20Spectra%20-%20references%20and%20web%20links.pdf)
+[David Boyd SAS Workshop Resource Links](https://github.com/dxwayne/SAS_Spectroscopy/blob/master/papers/Scientific%20Analysis%20of%20Amateur%20Spectra%20-%20references%20and%20web%20links.pdf)
 
 # Resources
 [Resources links to equipment, techniques, chats](https://github.com/dxwayne/SAS_Spectroscopy/wiki/Reference-Material)
