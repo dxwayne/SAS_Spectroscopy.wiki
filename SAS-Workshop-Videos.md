@@ -1,5 +1,7 @@
 # Videos
 
+[08 July 2019 V694 Mon ISIS processing tutorial](https://youtu.be/IN8Nw5wIO5o)
+
 [08 July 2019 Zoom Session](https://youtu.be/jfs2h_2hgok)
 
 [18 June 2019 Zoom Session](https://youtu.be/idVigpRyA-M)
