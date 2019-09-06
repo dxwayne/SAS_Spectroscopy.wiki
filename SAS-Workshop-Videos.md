@@ -1,29 +1,31 @@
 # Videos
 
-[16 July 2019 Zoom Session](https://youtu.be/V-359ikPIM8)
+[03 Sept 2019 Zoom Meeting](https://youtu.be/aelTmklXFeQ)
+
+[16 July 2019 Zoom Meeting](https://youtu.be/V-359ikPIM8)
 
 [08 July 2019 V694 Mon ISIS processing tutorial](https://youtu.be/IN8Nw5wIO5o)
 
-[08 July 2019 Zoom Session](https://youtu.be/jfs2h_2hgok)
+[08 July 2019 Zoom Meeting](https://youtu.be/jfs2h_2hgok)
 
-[18 June 2019 Zoom Session](https://youtu.be/idVigpRyA-M)
+[18 June 2019 Zoom Meeting](https://youtu.be/idVigpRyA-M)
 
-[4 June Zoom Session](https://youtu.be/XOsPbTNBHn0) Special session where David Boyd talks about using low resolution spectrographs to determine radial velocity of certain systems
+[04 June Zoom Meeting](https://youtu.be/XOsPbTNBHn0) Special session where David Boyd talks about using low resolution spectrographs to determine radial velocity of certain systems
 
-[3 June Zoom Session](https://youtu.be/_m_J0wJOd7A)
+[03 June Zoom Meeting](https://youtu.be/_m_J0wJOd7A)
 
-[20 May Zoom Session](https://youtu.be/DdpbcmlBFa8)
+[20 May Zoom Meeting](https://youtu.be/DdpbcmlBFa8)
 
-[13 May Zoom Session](https://youtu.be/p4blShOnREw)
+[13 May Zoom Meeting](https://youtu.be/p4blShOnREw)
 
-[6 May Zoom Session](https://youtu.be/beYfpvLD9d4)
+[06 May Zoom Meeting](https://youtu.be/beYfpvLD9d4)
 
-[29 April Zoom Session](https://youtu.be/BoLyP1W1dGE)
+[29 April Zoom Meeting](https://youtu.be/BoLyP1W1dGE)
 
-[21 April Zoom Session](https://youtu.be/9XdBLQkV3h0)
+[21 April Zoom Meeting](https://youtu.be/9XdBLQkV3h0)
 
-[1 April Zoom Session](https://youtu.be/tvUHxzD0WKY)
+[01 April Zoom Meeting](https://youtu.be/tvUHxzD0WKY)
 
-[25 March Zoom Session](https://youtu.be/1at-Nn8Wb4I)
+[25 March Zoom Meeting](https://youtu.be/1at-Nn8Wb4I)
 
-[18 March Zoom Session](https://youtu.be/-SZD-F8Mhq0)
+[18 March Zoom Meeting](https://youtu.be/-SZD-F8Mhq0)
