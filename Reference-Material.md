@@ -3,7 +3,7 @@
 * [Tom Smith and Tom Krajci SAS 2011 Remote Robotic Observatories Pt. 1.](https://youtu.be/Q4ottUUGUHM)
 * [Tom Smith and Tom Krajci SAS 2011 Remote Robotic Observatories Pt. 2](https://youtu.be/8VVWM3SQYHM)
 
-# Exxternal Links
+# External Links
 
 [Robin Leadbeater High Res. Spectroscopy.](http://www.threehillsobservatory.co.uk/astro/20151010g%20BAA%20VSS%20NLO%20-%20High%20resolution%20spectroscopy%20(Robin%20Leadbeater).pdf)
 
