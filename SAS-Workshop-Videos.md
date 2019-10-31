@@ -1,5 +1,7 @@
 # Videos
 
+[29 Oct 2019 Zoom Meeting](https://youtu.be/Kvb6QSS76_Y)
+
 [15 Oct 2019 Zoom Meeting](https://youtu.be/VI5T5rD9LXs)
 
 [01 Oct 2019 Zoom Meeting](https://youtu.be/YfWjhmiE7Lw)
