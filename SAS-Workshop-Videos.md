@@ -1,4 +1,7 @@
 # Videos
+[14 Apr 2020 Zoom Meeting](https://youtu.be/FOSuXH0pKX0)
+
+[31 March 2020 Zoom Meeting](https://youtu.be/tmoi9mkzvFA)
 
 [17 Mar 2020 Zoom Meeting](https://youtu.be/LoUqCIB5YCY) 
      
@@ -58,6 +61,3 @@
 
 [18 March Zoom Meeting](https://youtu.be/-SZD-F8Mhq0)
 
-[31 March 2020 Zoom Meeting](https://youtu.be/tmoi9mkzvFA)
-
-[14 Apr 2020 Zoom Meeting](https://youtu.be/FOSuXH0pKX0)
