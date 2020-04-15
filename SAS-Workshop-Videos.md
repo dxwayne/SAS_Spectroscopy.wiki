@@ -1,6 +1,6 @@
 # Videos
 
-[17 Mar 2020 Zoom Meeting](https://youtu.be/LoUqCIB5YCY)  [|   14 Apr 2020 Zoom Meeting](https://youtu.be/FOSuXH0pKX0)
+[17 Mar 2020 Zoom Meeting](https://youtu.be/LoUqCIB5YCY)      [|      14 Apr 2020 Zoom Meeting](https://youtu.be/FOSuXH0pKX0)
 
 [03 Mar 2020 Zoom Meeting](https://youtu.be/ZIU7OdjVYFI)
 
