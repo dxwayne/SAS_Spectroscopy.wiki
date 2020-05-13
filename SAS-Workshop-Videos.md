@@ -3,7 +3,15 @@
 [12 May 2020 Zoom Meeting](https://youtu.be/HXiswzZJH5g)
 
 Topics discussed
+Bob B. updated us on SAS 2020 Symposium Online meeting
 
+Tony and Sean updated us on ongoing Demetra testing
+
+Kevin described some new kit he has acquired for spectroscopy
+
+Then we viewed and discussed spectra shared by:
+
+Bob, Jack, Tony, Sean, Al, David B, David I. and Al. 
 [28 Apr 2020 Zoom Meeting](https://youtu.be/XAERt46Tu2o)
 
 [14 Apr 2020 Zoom Meeting](https://youtu.be/FOSuXH0pKX0)
