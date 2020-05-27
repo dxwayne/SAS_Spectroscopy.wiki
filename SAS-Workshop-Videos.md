@@ -1,5 +1,15 @@
 # Videos
 
+[26 May 2020 Zoom Meeting](https://youtu.be/0B-A_oU5ijk)
+
+Topics discussed
+Bob B. updated us again on SAS 2020 Symposium Online meeting beginning this Saturday.
+Sean and Tony demonstrated Demetra with a detailed explaination using the wavelength calibration
+tool with different line sets.
+We spent some time discussing new spectrum files acquired by Frank with his LISA.
+Jack described some recommendations from Robin Leadbeater for checking his LHIRESIII 
+to try and find the cause of the wavelength shift error.
+
 [12 May 2020 Zoom Meeting](https://youtu.be/HXiswzZJH5g)
 
 Topics discussed
