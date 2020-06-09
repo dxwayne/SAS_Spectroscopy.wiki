@@ -2,7 +2,7 @@
 
 [9 June 2020 Zoom Meeting](https://youtu.be/h23WtjppLy0)
 
-Topics discussed
+Topics discussed:
 David Boyd gave a clear and concise presentation one why we use a Reference star and how we go about choosing a     Reference star for developing an atmospheric and instrument response correction that we can then apply to our target spectrum.  This allow us to increase the scientific value of our spectrum and is typically a requirement for submitted spectrum to a database.
 Stan updated us on getting his new PW LX350/CDK14 configuration operational in one of his observatories.
 Kevin H. showed us his current mobile spectroscopy configuration and displayed some results of sampling various type of stars from Carbon to Wolf Rayet.
