@@ -1,5 +1,10 @@
 # Videos
 
+[23 June 2020 Zoom Meeting](https://youtu.be/Fv1ZAX2ePrs)
+
+Topics discussed:
+Brief discussion of of SAS2020.  Bob B. showed us the spectra of V1117 Her and some interesting shenanigans that might be going on inside that star.  Sean gave us an update on Demetra and the official release by Shelyak of version 5.1.60.  Then Sean showed us recent spectra taken with his Alpy.  Jack updated us on his LHIRESIII calibration problem and a column of bad pixels in his Atik406ex camera.  Al Stiewing took his LHIRESIII apart and we discussed what to do about a plastic sleeve that had fallen off the end of the micrommeter.  And Tony showed us the Calibrex unit that he had printed and assembled with operational calibration lamps. Frank updated us on his still unsolved calibration problem and John Wetmore showed us some recent spectra taken with his LISA. 
+
 [9 June 2020 Zoom Meeting](https://youtu.be/h23WtjppLy0)
 
 Topics discussed:
