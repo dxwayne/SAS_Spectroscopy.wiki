@@ -1,5 +1,10 @@
 # Videos
 
+[7 July 2020 Zoom Meeting](https://youtu.be/8tgKcHgJhuo)
+
+Topics discussed:
+François Cochard, CEO of Shelyak Instruments joined us from France.  He answered a number of questions we sent him in advance as well as new questions.  He covered Alpy, LISA, LHIRESIII and the upcoming UVEX spectrograph.  Frank's LISA calibration issues and an adjustment issue with Al's KHIRESIII were also discussed.  We agreed to all work on a project to take spectra of CH Cyg and compare our spectra at the next meeting.  And we welcomed Keith to our gang of spectroscopists.
+
 [23 June 2020 Zoom Meeting](https://youtu.be/Fv1ZAX2ePrs)
 
 Topics discussed:
