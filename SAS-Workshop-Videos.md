@@ -1,6 +1,7 @@
 # Videos
 
 [21 July 2020 Zoom Meeting](https://youtu.be/ubSqLnwM560)
+
 Topics Discussed:
 We were fortunate to have François Teyssier as our special guest.  Wayne warned us to take precautions against lightning strikes such as the one that took out a Paramount, Canon camera and other kit at the Strasburg Observatory in Colorado.  Next up was our CH Cyg project.  We had a detailed discussion and review of the spectra taken with Alpy, LISA and LHIRESIII spectrographs of our project star CH Cyg.  Sean described a detailed investigation of CH Cyg data taken with his Alpy and a wavelength shift of over 4 Å across 6 exposures.  He comparing his results in ISIS and Demetra and the results he got using the ISIS "Wavelength registration" option on the General tab.  We adopted AG Peg as our next project star AG Peg.
 
