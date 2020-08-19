@@ -1,5 +1,9 @@
 # Videos
 
+[18 August 2020 Zoom Meeting](https://youtu.be/YR6JToaxZu0)
+
+[5 August 2020] No Meeting this time period.
+
 [21 July 2020 Zoom Meeting](https://youtu.be/ubSqLnwM560)
 
 Topics Discussed:
