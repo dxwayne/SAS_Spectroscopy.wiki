@@ -2,6 +2,10 @@
 
 [18 August 2020 Zoom Meeting](https://youtu.be/YR6JToaxZu0)
 
+Topics Discussed:
+
+Sean Curry gave a short presentation on the "virtual" Pine Mountain Observatory Camp that involved working with high school students in Oregon.  The students were able to make astrometry, photometry, radio and spectroscopic observations and analyze the data.  Once again we were fortunate to have François Teyssier join our meeting. We discussed the Astronomers Telegram #13939 "Optical spectroscopic monitoring of Nova Cas 2020 = TCP J00114297+6611190 in which David Boyd was a significant contributor of spectra.  Then we moved on to discussion of our project star AG Peg and reviewed and discussed the submitted spectra.  Keith Shank got the most spectra, all of high quality.  And lastly we reviewed images acquired by Frank in a further attempt to identify the problems with his spectrograph. 
+
 [5 August 2020] No Meeting this time period.
 
 [21 July 2020 Zoom Meeting](https://youtu.be/ubSqLnwM560)
