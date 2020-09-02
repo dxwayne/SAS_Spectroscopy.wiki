@@ -1,5 +1,12 @@
 # Videos
 
+[01 September 2020 Zoom Meeting] (https://youtu.be/jyPlAQ-QhgA)
+
+Topics Discussed:
+
+Stan updated us on the changes he is making to his observatory for the installation of his new PW L350 mount.  Frank's LISA is in France at Shelyak for a tuneup. Briefly discussed Nova Cas 2020.  Reviewed spectra submitted by John W. and Keith for our project star Z And.  David Boyd discussed the importance of accurate photometry if one is to flux calibrate their own spectra, otherwise the method he uses to flux calibrate the spectra in the ARAS database using AAVSO photometry produces better results.  Discussion of the importance of choosing a good Reference star for Response correction of our spectra.  Sean showed us a comparison of results in wavelength calibration in Demetra vs ISIS.
+
+
 [18 August 2020 Zoom Meeting](https://youtu.be/YR6JToaxZu0)
 
 Topics Discussed:
