@@ -2,7 +2,7 @@
 
 [15 September 2020 Zoom Meeting] (https://youtu.be/8LyuEsri0WQ)
 
-The bulk of the meeting was used to discuss Reference star selection for response correction of spectra.  We discussed the merits and potential pitfalls of the list of Reference stars put forward for our test case of Nova Cas 2020.  And we explored some of the tools commonly used for choosing a Reference star.  We briefly looked at the question proposed by Bob B. in his email regarding comparing spectra and when are differences real or just noise.  We also identified some interests of the group for future projects.
+The bulk of the meeting was used to discuss Reference star selection for response correction of spectra.  We discussed the merits and potential pitfalls of the list of Reference stars put forward by some of our group for our test case of Nova Cas 2020.  And we explored some of the tools commonly used for choosing a Reference star.  We briefly looked at the question proposed by Bob B. in his email regarding comparing spectra and when are differences real or just noise.  We also identified some interests of the group for future projects.
 
 [01 September 2020 Zoom Meeting] (https://youtu.be/jyPlAQ-QhgA)
 
