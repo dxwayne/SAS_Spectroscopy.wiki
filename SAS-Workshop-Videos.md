@@ -1,6 +1,6 @@
 # Videos
 
-[28 September 2020 Zoom Meeting] (https://youtu.be/fEIivtOtuzE)
+[28 September 2020 Zoom Meeting](https://youtu.be/fEIivtOtuzE)
 
 Topics Discussed:
 We welcomed Gary Walker to our group.
@@ -16,7 +16,7 @@ Gary asked about automating the acquisition of spectra, a subject we have talked
 Project Star for taking spectra is AG Peg  21 51 01.9733955799 +12 37 32.124041390
 Measured it at Vmag about 8.53 last night so it should be within reach of most of our systems.  For those of you with operational spectrographs please consider adding this target into you observing plan.
 
-[15 September 2020 Zoom Meeting] (https://youtu.be/8LyuEsri0WQ)
+[15 September 2020 Zoom Meeting](https://youtu.be/8LyuEsri0WQ)
 
 Topics Discussed:  
 The bulk of the meeting was used to discuss Reference star selection for response correction of spectra.  We discussed the merits and potential pitfalls of the list of Reference stars put forward by some of our group for our test case of Nova Cas 2020.  And we explored some of the tools commonly used for choosing a Reference star.  We briefly looked at the question proposed by Bob B. in his email regarding comparing spectra and when are differences real or just noise.  We also identified some interests of the group for future projects.
