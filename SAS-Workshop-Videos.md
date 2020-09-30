@@ -1,5 +1,47 @@
 # Videos
 
+[28 September 2020 Zoom Meeting] (https://youtu.be/fEIivtOtuzE)
+
+Topics Discussed:
+
+We welcomed Gary Walker to our group.
+
+David Boyd brought us up to date on the new features in version 1.3 of Paolo Berardi and Marco Leonardi’s Miles_Search Tool for finding suitable Reference stars for response correcting our spectra.
+
+Some links and please note that several of these links may be blocked by your browser as potentially unsafe.  You have to decide:(
+
+
+Reference Star Finder - François Teyssier
+
+http://www.spectro-aras.com/forum/viewtopic.php?f=8&t=2301&p=12588&hilit=reference+star+finder#p12588
+
+
+http://www.astronomie-amateur.fr/Documents%20Spectro/ReferenceStarFinder.xlsm
+
+
+Miles_Search_V1.3 - Berardi & Leonardi
+
+http://www.spectro-aras.com/forum/viewtopic.php?f=8&t=941&start=10
+
+Spreadsheet (64 bit version, 1 Mb):
+http://quasar.teoth.it/html/varie/MILES_SEARCH_V1_3.zip
+
+Miles spectral database (34 Mb):
+http://quasar.teoth.it/html/varie/MILES_OBS_V2.zip
+
+For Miles_Search_V1.3, you must download both the Excel program and the Miles star database.Y  Extract both zip files to separate
+
+The instructions on the website are a bit confusing as they refer you to instructions for installing the first version of the spreadsheet tool.  For Miles_Search_V1.3, you must download both the Excel program and the Miles star database.  Extract both zip files to separate folders.  Copy all 985 data files from the MILES_OBS_V2 folder into the MILES_OBS folder that is contained within the MILES_SEARCH_V13 folder.  Don’t shoot me if this is still not clear ………. :)
+
+Jack described the need for a better method and software tool for focusing a spectrograph on the slit.  So we had a discussion of the methods used in the group which basically is to take an image, measure the FWHM or PSF of the line and tweak focus to until you get a satisfactory value.
+
+David Boyd explained the difference between Relative Flux calibrated spectrum and Absolute Flux calibration in ergs/cm2/sec/Å.  The question was prompted by a recent posting by Robin Leadbeater.
+
+Gary asked about automating the acquisition of spectra, a subject we have talked about numerous times before and a lively discussion ensued.
+
+Project Star for taking spectra is AG Peg  21 51 01.9733955799 +12 37 32.124041390
+Measured it at Vmag about 8.53 last night so it should be within reach of most of our systems.  For those of you with operational spectrographs please consider adding this target into you observing plan.
+
 [15 September 2020 Zoom Meeting] (https://youtu.be/8LyuEsri0WQ)
 
 Topics Discussed:  
