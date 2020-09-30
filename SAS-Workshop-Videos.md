@@ -6,7 +6,7 @@ Topics Discussed:
 We welcomed Gary Walker to our group.
 David Boyd brought us up to date on the new features in version 1.3 of Paolo Berardi and Marco Leonardi’s Miles_Search Tool for finding suitable Reference stars for response correcting our spectra.
 
-For Miles_Search_V1.3, you must download both the Excel program and the Miles star database.Y  Extract both zip files to separate folders.
+For Miles_Search_V1.3, you must download both the Excel program and the Miles star database.  Extract both zip files to separate folders.
 The instructions on the website are a bit confusing as they refer you to instructions for installing the first version of the spreadsheet tool.  For Miles_Search_V1.3, you must download both the Excel program and the Miles star database.  Extract both zip files to separate folders.  Copy all 985 data files from the MILES_OBS_V2 folder into the MILES_OBS folder that is contained within the MILES_SEARCH_V13 folder.  Don’t shoot me if this is still not clear ………. :)
 
 Jack described the need for a better method and software tool for focusing a spectrograph on the slit.  So we had a discussion of the methods used in the group which basically is to take an image, measure the FWHM or PSF of the line and tweak focus to until you get a satisfactory value.  David Boyd explained the difference between Relative Flux calibrated spectrum and Absolute Flux calibration in ergs/cm2/sec/Å.  The question was prompted by a recent posting by Robin Leadbeater.
