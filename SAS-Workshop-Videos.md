@@ -35,7 +35,7 @@ Measured it at Vmag about 8.53 last night so it should be within reach of most o
 Topics Discussed:  
 The bulk of the meeting was used to discuss Reference star selection for response correction of spectra.  We discussed the merits and potential pitfalls of the list of Reference stars put forward by some of our group for our test case of Nova Cas 2020.  And we explored some of the tools commonly used for choosing a Reference star.  We briefly looked at the question proposed by Bob B. in his email regarding comparing spectra and when are differences real or just noise.  We also identified some interests of the group for future projects.
 
-[01 September 2020 Zoom Meeting] (https://youtu.be/jyPlAQ-QhgA)  
+[01 September 2020 Zoom Meeting](https://youtu.be/jyPlAQ-QhgA)  
 Topics Discussed:  
 Stan updated us on the changes he is making to his observatory for the installation of his new PW L350 mount.  Frank's LISA is in France at Shelyak for a tuneup. Briefly discussed Nova Cas 2020.  Reviewed spectra submitted by John W. and Keith for our project star Z And.  David Boyd discussed the importance of accurate photometry if one is to flux calibrate their own spectra, otherwise the method he uses to flux calibrate the spectra in the ARAS database using AAVSO photometry produces better results.  Discussion of the importance of choosing a good Reference star for Response correction of our spectra.  Sean showed us a comparison of results in wavelength calibration in Demetra vs ISIS.
 
