@@ -1,5 +1,19 @@
 # Videos
 
+[27 October 2020 Zoom Meeting](https://youtu.be/-hAQ5F83VWI)
+Topics Discussed:
+Frank updated us on the status of his LISA recently received back from France.
+
+Link to new Analysis paper by Christian Buil on the ZWO ASI294mm camera and comparisons with the ZWO ASI183mm
+http://www.astrosurf.com/buil/asi294mm/
+
+And a link to recent discussion on this topic.
+http://spectro-aras.com/forum/viewtopic.php?f=8&t=2660
+
+Fr. Dr. Christopher Corbally joined our Spectroscopy Discussion Group.  For those of you who missed the meeting, Dr. Corbally is currently with the Vatican Observatory Research Group, Steward Observatory, Tucson AZ, USA.
+
+He gave us a bit of background on the Vatican Observatory at Mt. Graham and discussed some recent spectral classification work on Lambda Boo stars.  And there was a discussion on types of work and star categories that we small telescope scientists can make contributions.
+
 [28 September 2020 Zoom Meeting](https://youtu.be/fEIivtOtuzE)
 
 Topics Discussed:
