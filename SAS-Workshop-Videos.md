@@ -14,8 +14,26 @@ Fr. Dr. Christopher Corbally joined our Spectroscopy Discussion Group.  For thos
 
 He gave us a bit of background on the Vatican Observatory at Mt. Graham and discussed some recent spectral classification work on Lambda Boo stars.  And there was a discussion on types of work and star categories that we small telescope scientists can make contributions.
 
-[28 September 2020 Zoom Meeting](https://youtu.be/fEIivtOtuzE)
+[13 October 2020 Zoom Meeting](https://youtu.be/Eqd9x5EEtik)
+Topics Discussed:
 
+Frank got his LISA back from Shelyak!
+
+New software package for spectral processing.
+
+spectrocalc2.html
+
+Brief discussion on which databases and what type of stars, etc. we each submit our data too.
+
+Presentation and discussion of the spectrum that some in our group took of our project star AG Peg.  Thanks to all those who took spectra.  Congratulations to Keith for the most, high quality, spectra of this project star.  François Teyssier helped us in the analysis of spectra and explained some of the processes in the Symbiotic that produce the lines we see in the spectra.
+
+Wayne gave a short presentation on using SIMBAD for Literature search.
+
+Wayne also volunteered to assemble a list of each of our favorite Reference books and websites to share with the group.  So please send you lists to Wayne for compilation.
+
+VV Cep and the paper that Jack and Al contributed too will be discussed in our next meeting as we ran out of time yesterday.
+
+[28 September 2020 Zoom Meeting](https://youtu.be/fEIivtOtuzE)
 Topics Discussed:
 We welcomed Gary Walker to our group.
 David Boyd brought us up to date on the new features in version 1.3 of Paolo Berardi and Marco Leonardi’s Miles_Search Tool for finding suitable Reference stars for response correcting our spectra.
