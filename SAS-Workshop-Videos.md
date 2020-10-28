@@ -1,6 +1,7 @@
 # Videos
 
 [27 October 2020 Zoom Meeting](https://youtu.be/-hAQ5F83VWI)
+
 Topics Discussed:
 Frank updated us on the status of his LISA recently received back from France.
 
