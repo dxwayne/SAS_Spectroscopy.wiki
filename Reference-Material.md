@@ -5,6 +5,8 @@
 
 # External Links
 
+[NIST Atomic Line Lists by Wavelength Range](https://physics.nist.gov/PhysRefData/Handbook/Tables/findinglist1_a.htm)
+
 [Robin Leadbeater High Res. Spectroscopy.](http://www.threehillsobservatory.co.uk/astro/20151010g%20BAA%20VSS%20NLO%20-%20High%20resolution%20spectroscopy%20(Robin%20Leadbeater).pdf)
 
 # Remote Observatory Case Studies
